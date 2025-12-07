@@ -150,6 +150,7 @@ class DanmuWindow:
             if self.x + self.width <= 0:
                 self.window.destroy()
                 return
+            # noinspection PyTypeChecker
             self.window.after(50, self.move)
         except tk.TclError:
             pass
